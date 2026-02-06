@@ -2,13 +2,13 @@ import java.util.*;
 public class Loan {
 public static void main(String[] args)
 {
-    Scanner.sc=new scanner(System.in);
+    Scanner sc =new Scanner(System.in);
     System.out.println("age");
-    int age=sc.nextInt;
+    int age=sc.nextInt();
       System.out.println("salary");
-    int salary=sc.nextInt;
+    int salary=sc.nextInt();
       System.out.println("credit_score");
-    int credit_score=sc.nextInt;
+    int credit_score= sc.nextInt();
     if(age<21) 
         System.out.println("loan rejected");
     else if(credit_score<650)
@@ -19,7 +19,7 @@ public static void main(String[] args)
     {
         System.out.println("loan approved");
     }
-    else if(salary>=25000 && !hasExistingLoan){
+    else if(salary>=25000){
         System.out.println("Loan approved");
     }
         else {
