@@ -1,0 +1,20 @@
+import java.util.Scanner;
+public class income tax{
+    public static void main(String[] args)
+    {
+        Scanner sc=new Scanner (System.in);
+        System.out.println("please enter the amount");
+        int amount=sc.nextInt();
+        double tax;
+        if(amount<=250000)
+            tax=0;
+    
+        else if (amount>250000 && amount<500000)
+            tax=amount*0.05;
+        else if(amount>500000 && amount<1000000)
+            tax=amount*0.1;
+        else
+            tax=amount*0.2;
+        System.out.println("total tax amount="+tax);
+    }
+}
